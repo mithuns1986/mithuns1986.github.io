@@ -1,48 +1,54 @@
-# Mithun S — SRE & Platform Engineering Portfolio
+# Mithun S — SRE Lead & Platform Engineering Portfolio
 
-A responsive, static portfolio website for GitHub Pages. No build tools, package installation or backend required.
+This repository contains the source for the personal portfolio website published with GitHub Pages.
 
-## Files
+## Live website
 
-- `index.html` — page content and metadata
-- `styles.css` — responsive dark-theme styling
-- `script.js` — mobile navigation and current year
-- `assets/favicon.svg` — site icon
+- **GitHub Pages:** https://mithuns1986.github.io/
+- **Custom domain (configured):** `mithun.sre`
 
-## Before publishing
+The repository is named `mithuns1986.github.io`, which is GitHub's special user-site repository format. The public site is served from the repository root on the `main` branch.
 
-1. Replace `ADD_YOUR_PUBLIC_EMAIL` in `index.html` with a public professional email address.
-2. Replace the generic LinkedIn URL with your exact LinkedIn profile URL.
-3. Add a resume PDF to `assets/` (for example `Mithun-S-Resume.pdf`) and add a visible download link if you want recruiters to download it.
-4. Review the career summaries and impact figures. Keep only details you are comfortable sharing publicly and that are permitted by your employment confidentiality obligations.
-5. The profile image currently uses your existing GitHub avatar URL. To use a different professional headshot, add it to `assets/` (for example `profile.jpg`) and change the `img` source in `index.html` to `assets/profile.jpg`.
+## Repository contents
 
-## Publish free with GitHub Pages
+| Path | Purpose |
+|---|---|
+| `index.html` | Portfolio content, page metadata, project links and contact section |
+| `styles.css` | Responsive styling and layout |
+| `script.js` | Mobile navigation and dynamic copyright year |
+| `assets/favicon.svg` | Browser tab icon |
+| `CNAME` | Custom domain configured for GitHub Pages |
 
-### Option A — use the recommended personal-site repository
+## GitHub Pages configuration
 
-1. Sign in to GitHub as `mithuns1986`.
-2. Create a **public** repository named exactly `mithuns1986.github.io`.
-3. Upload all files and folders from this package to the repository root (not the ZIP file itself).
-4. Commit the files to the `main` branch.
-5. Open **Settings → Pages**.
-6. Under **Build and deployment**, choose **Deploy from a branch**.
-7. Select branch `main` and folder `/ (root)`, then save.
-8. Wait for the Pages deployment to finish. Your website will be available at:
+To publish or verify the site:
 
-   https://mithuns1986.github.io/
+1. Open **Settings → Pages** in this repository.
+2. Under **Build and deployment**, select **Deploy from a branch**.
+3. Select branch `main` and folder `/(root)`.
+4. Save the configuration.
+5. Confirm that the custom domain shown in Pages settings is `mithun.sre` and that the HTTPS option becomes available after DNS and certificate provisioning complete.
 
-### Option B — use an existing repository
+The `CNAME` file is already present in the repository and contains `mithun.sre`. Do not change it unless the custom domain is intentionally changed.
 
-Upload the files to a repository you control, then enable Pages in **Settings → Pages** using `main` and `/ (root)`. The default URL will be `https://mithuns1986.github.io/REPOSITORY-NAME/`.
+## Updating the portfolio
 
-## Updating the website
+Edit the relevant files directly in this repository and commit changes to `main`. GitHub Pages republishes the site after a successful deployment.
 
-Edit `index.html`, `styles.css` or `script.js` in GitHub and commit the changes. GitHub Pages automatically republishes the site.
+Before making the site public or sharing it with recruiters, review these items in `index.html`:
 
-## Privacy and accuracy checklist
+- Replace `ADD_YOUR_PUBLIC_EMAIL` with a professional email address you are comfortable publishing, or remove the email link if you do not want an address displayed.
+- Replace the generic LinkedIn URL with your actual public LinkedIn profile URL.
+- Optionally add a current PDF resume under `assets/` and link it from the page.
+- Confirm that the profile photo is the intended professional image.
+- Verify all role descriptions, dates, project descriptions and metrics against your approved CV and public-disclosure requirements.
 
-- Do not publish internal architecture diagrams, customer names, incident details, credentials, private URLs or employer-confidential metrics.
-- The approximately $27K/year figure is described as an identified opportunity, not realized savings.
-- The ~$5K savings figure should be retained only if it is approved for public disclosure and accurately reflects the initiative.
-- Add only a resume that you are comfortable making publicly accessible.
+## Accuracy and confidentiality
+
+The portfolio presents high-level career and project information. Do not publish confidential employer or customer information, internal architecture, private incident details, credentials, private service URLs or metrics that are not approved for public disclosure.
+
+The approximately **$27K/year** figure is described as an identified potential savings opportunity, not realized savings. Retain the approximately **$5K** savings figure only if it is accurate and approved for public disclosure.
+
+## Free hosting
+
+GitHub Pages provides static hosting for this personal portfolio. A custom domain is optional; the default GitHub Pages address remains available at https://mithuns1986.github.io/.
